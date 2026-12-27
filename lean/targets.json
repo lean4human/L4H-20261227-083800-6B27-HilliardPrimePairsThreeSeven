@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-083800-6B27-HilliardPrimePairsThreeSeven",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "34f9f8da795a476dcd7a3966bbb3f54135522b3f7b83b5a6f82e4ba4b0bb3c90",
+      "source": {
+        "revision": "1ff8cbbead98a2f03ded10bfd5edce7180e92de9",
+        "path": "README.md",
+        "sha256": "42c9b6771bd00c958004a0cd6ca1fb3478c75b91028ccc9743d83a71e279a341",
+        "authors": [
+          "Cino Hilliard"
+        ],
+        "locator": "OEIS A076746, revision twenty one, lines five through seven, prime pair definition and infinitude question.",
+        "prior_credit": "Cino Hilliard asked this question in OEIS A076746 in 2002. Don Reble edited the entry. Roger L. Bagula extended the list."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $k\\ge0$, consider the pair $(10k+3,10k+7)$. Keep it if both entries are prime.\n\nAre there infinitely many such pairs? In other words, for every integer $B\\ge0$ is there an integer $k>B$ such that $10k+3$ and $10k+7$ are both prime?",
+          "title": "Are there infinitely many prime pairs four apart with the smaller prime ending in three?",
+          "value": "Determine whether primes four apart occur infinitely often with the smaller one ending in three."
+        },
+        "zh": {
+          "statement": "对每个整数 $k\\ge0$，考察数对 $(10k+3,10k+7)$。仅当两个数都是素数时保留这组数对。\n\n保留下来的数对有无穷多组吗？换言之，对每个整数 $B\\ge0$，是否都存在整数 $k>B$，使得 $10k+3$ 和 $10k+7$ 同时为素数？",
+          "title": "末位为三和七且相差四的素数对有无穷多组吗？",
+          "value": "判断相差四且较小者末位为三的素数对是否有无穷多组。"
+        }
+      }
+    }
+  }
 }
