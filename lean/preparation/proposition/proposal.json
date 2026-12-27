@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Is this sequence infinite?",
+      "id": "bound",
+      "lean_fragment": "∀ B : ℕ, ∃ k : ℕ, B < k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "10k+3",
+      "id": "first",
+      "lean_fragment": "Nat.Prime (10 * k + 3)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "10k+7",
+      "id": "second",
+      "lean_fragment": "Nat.Prime (10 * k + 7)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "pairs of primes",
+      "id": "pair",
+      "lean_fragment": "Nat.Prime (10 * k + 3) ∧ Nat.Prime (10 * k + 7)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-1ff8cbbead98a2f03ded10bfd5edce7180e92de9",
+  "reading": {
+    "en": {
+      "contribution": "Determine whether primes four apart occur infinitely often with the smaller one ending in three.",
+      "credit": "Cino Hilliard asked this question in OEIS A076746 in 2002. Don Reble edited the entry. Roger L. Bagula extended the list.",
+      "motivation": "Seven and eleven are four apart but fail the last digit condition. Apart from the first pair, the smaller prime must leave remainder thirteen on division by thirty.",
+      "statement": "For each integer $k\\ge0$, consider the pair $(10k+3,10k+7)$. Keep it if both entries are prime.\n\nAre there infinitely many such pairs? In other words, for every integer $B\\ge0$ is there an integer $k>B$ such that $10k+3$ and $10k+7$ are both prime?",
+      "title": "Are there infinitely many prime pairs four apart with the smaller prime ending in three?"
+    },
+    "zh": {
+      "contribution": "判断相差四且较小者末位为三的素数对是否有无穷多组。",
+      "credit": "Cino Hilliard 于 2002 年在 OEIS A076746 中提出此问。Don Reble 编辑了条目，Roger L. Bagula 扩充了数表。",
+      "motivation": "七与十一也相差四，却不满足末位条件。除了第一对，较小的素数除以三十都余十三。",
+      "statement": "对每个整数 $k\\ge0$，考察数对 $(10k+3,10k+7)$。仅当两个数都是素数时保留这组数对。\n\n保留下来的数对有无穷多组吗？换言之，对每个整数 $B\\ge0$，是否都存在整数 $k>B$，使得 $10k+3$ 和 $10k+7$ 同时为素数？",
+      "title": "末位为三和七且相差四的素数对有无穷多组吗？"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-083800-6B27-HilliardPrimePairsThreeSeven",
+  "review_scope": {
+    "boundary_cases": "The parameter zero gives the initial pair three and seven. Excluding that one pair from an unboundedness test leaves infinitude unchanged. No condition on intermediate primes is imposed.",
+    "correspondence": {
+      "conclusion": "Successful parameters exceed every natural bound.",
+      "correspondence": "Distinct parameters produce distinct pairs. Each contributes two entries. The list is infinite exactly when the set of successful natural parameters is unbounded. The specified last digits and the difference of four are built into the two expressions.",
+      "definitions": "The bound and the common parameter are natural numbers. Both prime tests use positive natural numbers.",
+      "hypotheses": "For each integer $k\\ge0$, consider the pair $(10k+3,10k+7)$. Keep it if both entries are prime.",
+      "reviewer": "site-review-EpVeJobbI5OX5CDkvse6B9AG_W3tyknHbXqCAohMwHw",
+      "scope": "The parameter zero gives the initial pair three and seven. Excluding that one pair from an unboundedness test leaves infinitude unchanged. No condition on intermediate primes is imposed.",
+      "source_statement": "For each integer $k\\ge0$, consider the pair $(10k+3,10k+7)$. Keep it if both entries are prime.\n\nAre there infinitely many such pairs? In other words, for every integer $B\\ge0$ is there an integer $k>B$ such that $10k+3$ and $10k+7$ are both prime?"
+    },
+    "dependencies": "Natural number arithmetic, order and primality.",
+    "domains": "The bound and the common parameter are natural numbers. Both prime tests use positive natural numbers.",
+    "nonvacuity": "The parameters zero, one and four yield three pairs. The parameter seven fails the second prime test.",
+    "preparer": "site-publication-1ff8cbbead98a2f03ded10bfd5edce7180e92de9",
+    "reviewer": "site-review-EpVeJobbI5OX5CDkvse6B9AG_W3tyknHbXqCAohMwHw",
+    "source_sha256": "42c9b6771bd00c958004a0cd6ca1fb3478c75b91028ccc9743d83a71e279a341",
+    "target_digest": "34f9f8da795a476dcd7a3966bbb3f54135522b3f7b83b5a6f82e4ba4b0bb3c90"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Cino Hilliard"
+    ],
+    "locator": "OEIS A076746, revision twenty one, lines five through seven, prime pair definition and infinitude question.",
+    "path": "README.md",
+    "prior_credit": "Cino Hilliard asked this question in OEIS A076746 in 2002. Don Reble edited the entry. Roger L. Bagula extended the list.",
+    "revision": "1ff8cbbead98a2f03ded10bfd5edce7180e92de9",
+    "sha256": "42c9b6771bd00c958004a0cd6ca1fb3478c75b91028ccc9743d83a71e279a341"
+  },
+  "source_digest": "42c9b6771bd00c958004a0cd6ca1fb3478c75b91028ccc9743d83a71e279a341",
+  "sources": {
+    "README.md": {
+      "sha256": "42c9b6771bd00c958004a0cd6ca1fb3478c75b91028ccc9743d83a71e279a341"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Basic\n\ndef wishpool_target_prop : Prop :=\n  ∀ B : ℕ, ∃ k : ℕ, B < k ∧ Nat.Prime (10 * k + 3) ∧ Nat.Prime (10 * k + 7)\n",
+    "state": "preparing",
+    "target_digest": "34f9f8da795a476dcd7a3966bbb3f54135522b3f7b83b5a6f82e4ba4b0bb3c90"
+  },
+  "target_id": "proposition"
+}
