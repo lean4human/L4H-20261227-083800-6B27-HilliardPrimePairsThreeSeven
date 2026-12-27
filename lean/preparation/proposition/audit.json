@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first pair at parameter zero is retained in the recurrence but cannot witness a strict bound of zero.",
+      "clause": "bound",
+      "conclusion": "Unbounded eligible parameters are equivalent to infinitely many two-entry pairs.",
+      "definitions": "The existential witness is a natural parameter strictly exceeding the bound.",
+      "dependencies": "Only finite initial intervals of the natural numbers are needed for the infinitude equivalence.",
+      "hypotheses": "Both prime requirements apply to that witness.",
+      "nonvacuity": "Parameter one gives thirteen and seventeen and witnesses the bound zero.",
+      "quantifiers": "Every natural lower bound on eligible parameters is quantified.",
+      "scope_and_credit": "The unbounded test is exactly the infinitude question at line seven, already present in Hilliard's earliest archived edition.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The smallest permitted parameter zero gives the prime three.",
+      "clause": "first",
+      "conclusion": "The formula fixes the final digit at three and determines the smaller entry.",
+      "definitions": "The formula is ten times the natural parameter plus three.",
+      "dependencies": "The target uses ordinary natural arithmetic and Nat.Prime.",
+      "hypotheses": "The first entry must satisfy natural-number primality.",
+      "nonvacuity": "At parameter four it gives forty-three, accepted by trial division.",
+      "quantifiers": "For each bound the smaller number is evaluated at the same single witness parameter.",
+      "scope_and_credit": "The first formula comes directly from line five of the fixed entry.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Parameter zero gives seven, distinct from the smaller prime.",
+      "clause": "second",
+      "conclusion": "The final digit is seven and the difference from the smaller entry is four.",
+      "definitions": "The formula is ten times the parameter plus seven.",
+      "dependencies": "Natural addition and multiplication preserve the exact offset in both formulas.",
+      "hypotheses": "The second entry must satisfy the same primality predicate.",
+      "nonvacuity": "Parameter seven gives seventy-seven and fails despite primality of seventy-three.",
+      "quantifiers": "The larger entry uses the identical parameter in the same existential quantifier.",
+      "scope_and_credit": "The second formula is stated in line five alongside the first.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The example at parameter seven is rejected because its second entry is composite.",
+      "clause": "pair",
+      "conclusion": "Each success gives exactly one ordered pair of the specified kind.",
+      "definitions": "A conjunction applies both primality predicates to the same parameter.",
+      "dependencies": "The conjunction and the fixed arithmetic offsets require no prime-distribution theorem.",
+      "hypotheses": "Primality of only one of the two entries is insufficient.",
+      "nonvacuity": "Parameter four supplies the accepted pair forty-three and forty-seven.",
+      "quantifiers": "Each lower bound calls for one parameter satisfying both prime tests together.",
+      "scope_and_credit": "The source's pair definition and worked rejection appear at lines five and nine.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "75266d72597bc0bf337976e62448290df9ed0ce35d692ecf73913c9c9dfbe47c",
+  "repository": "lean4human/L4H-20261227-083800-6B27-HilliardPrimePairsThreeSeven",
+  "reviewer_operation": "site-review-EpVeJobbI5OX5CDkvse6B9AG_W3tyknHbXqCAohMwHw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The defined sequence is built from exactly those natural parameters for which the two displayed entries are simultaneously prime. Every successful parameter contributes two distinct entries and successive pairs are disjoint and ordered, so infinitely many entries means unbounded successful parameters. The Lean target asks for that full infinitude claim with the original fixed last digits and offsets and both prime tests on a common parameter.",
+  "source_digest": "42c9b6771bd00c958004a0cd6ca1fb3478c75b91028ccc9743d83a71e279a341",
+  "target_id": "proposition"
+}
