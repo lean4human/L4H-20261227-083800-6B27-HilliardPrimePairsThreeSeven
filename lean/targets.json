@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "34f9f8da795a476dcd7a3966bbb3f54135522b3f7b83b5a6f82e4ba4b0bb3c90",
-      "source": {
-        "revision": "1ff8cbbead98a2f03ded10bfd5edce7180e92de9",
-        "path": "README.md",
-        "sha256": "42c9b6771bd00c958004a0cd6ca1fb3478c75b91028ccc9743d83a71e279a341",
-        "authors": [
-          "Cino Hilliard"
-        ],
-        "locator": "OEIS A076746, revision twenty one, lines five through seven, prime pair definition and infinitude question.",
-        "prior_credit": "Cino Hilliard asked this question in OEIS A076746 in 2002. Don Reble edited the entry. Roger L. Bagula extended the list."
-      },
       "reading": {
         "en": {
           "statement": "For each integer $k\\ge0$, consider the pair $(10k+3,10k+7)$. Keep it if both entries are prime.\n\nAre there infinitely many such pairs? In other words, for every integer $B\\ge0$ is there an integer $k>B$ such that $10k+3$ and $10k+7$ are both prime?",
@@ -35,7 +23,43 @@
           "title": "末位为三和七且相差四的素数对有无穷多组吗？",
           "value": "判断相差四且较小者末位为三的素数对是否有无穷多组。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The parameter zero gives the initial pair three and seven. Excluding that one pair from an unboundedness test leaves infinitude unchanged. No condition on intermediate primes is imposed.",
+        "correspondence": {
+          "conclusion": "Successful parameters exceed every natural bound.",
+          "correspondence": "Distinct parameters produce distinct pairs. Each contributes two entries. The list is infinite exactly when the set of successful natural parameters is unbounded. The specified last digits and the difference of four are built into the two expressions.",
+          "definitions": "The bound and the common parameter are natural numbers. Both prime tests use positive natural numbers.",
+          "hypotheses": "For each integer $k\\ge0$, consider the pair $(10k+3,10k+7)$. Keep it if both entries are prime.",
+          "reviewer": "site-review-EpVeJobbI5OX5CDkvse6B9AG_W3tyknHbXqCAohMwHw",
+          "scope": "The parameter zero gives the initial pair three and seven. Excluding that one pair from an unboundedness test leaves infinitude unchanged. No condition on intermediate primes is imposed.",
+          "source_statement": "For each integer $k\\ge0$, consider the pair $(10k+3,10k+7)$. Keep it if both entries are prime.\n\nAre there infinitely many such pairs? In other words, for every integer $B\\ge0$ is there an integer $k>B$ such that $10k+3$ and $10k+7$ are both prime?"
+        },
+        "dependencies": "Natural number arithmetic, order and primality.",
+        "domains": "The bound and the common parameter are natural numbers. Both prime tests use positive natural numbers.",
+        "evidence": {
+          "audit_sha256": "db47daaa144c431d5454ec8288a4c656914c17c0083a6aa68047da02e2fd0a92",
+          "owner_pull_request": 1,
+          "proposal_sha256": "75266d72597bc0bf337976e62448290df9ed0ce35d692ecf73913c9c9dfbe47c"
+        },
+        "nonvacuity": "The parameters zero, one and four yield three pairs. The parameter seven fails the second prime test.",
+        "preparer": "site-publication-1ff8cbbead98a2f03ded10bfd5edce7180e92de9",
+        "reviewer": "site-review-EpVeJobbI5OX5CDkvse6B9AG_W3tyknHbXqCAohMwHw",
+        "source_sha256": "42c9b6771bd00c958004a0cd6ca1fb3478c75b91028ccc9743d83a71e279a341",
+        "target_digest": "34f9f8da795a476dcd7a3966bbb3f54135522b3f7b83b5a6f82e4ba4b0bb3c90"
+      },
+      "source": {
+        "authors": [
+          "Cino Hilliard"
+        ],
+        "locator": "OEIS A076746, revision twenty one, lines five through seven, prime pair definition and infinitude question.",
+        "path": "README.md",
+        "prior_credit": "Cino Hilliard asked this question in OEIS A076746 in 2002. Don Reble edited the entry. Roger L. Bagula extended the list.",
+        "revision": "1ff8cbbead98a2f03ded10bfd5edce7180e92de9",
+        "sha256": "42c9b6771bd00c958004a0cd6ca1fb3478c75b91028ccc9743d83a71e279a341"
+      },
+      "state": "ready",
+      "target_digest": "34f9f8da795a476dcd7a3966bbb3f54135522b3f7b83b5a6f82e4ba4b0bb3c90"
     }
   }
 }
